@@ -113,7 +113,12 @@
           },
           {
             "group": "Prima",
-            "pages": []
+            "pages": [
+              "prima/introduction",
+              "prima/tebex-settings",
+              "prima/questions-and-fixes",
+              "astro/changelogs-2"
+            ]
           },
           {
             "group": "Wisteria",
