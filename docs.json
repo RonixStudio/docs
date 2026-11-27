@@ -97,11 +97,11 @@
       {
         "dropdown": "Tebex Themes",
         "pages": [
-          "tebex-introduction",
+          "tebex/introduction",
           "products/vio",
-          "astro/installation",
-          "astro/features",
-          "astro/license",
+          "tebex/installation",
+          "tebex/features",
+          "tebex/license",
           {
             "group": "Astro",
             "pages": [
