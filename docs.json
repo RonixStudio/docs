@@ -131,7 +131,12 @@
           },
           {
             "group": "Mossgate",
-            "pages": []
+            "pages": [
+              "mossgate/introduction",
+              "mossgate/tebex-settings",
+              "mossgate/questions-and-fixes",
+              "mossgate/changelogs"
+            ]
           },
           {
             "group": "Tessera",
