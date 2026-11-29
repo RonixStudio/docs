@@ -117,12 +117,17 @@
               "prima/introduction",
               "prima/tebex-settings",
               "prima/questions-and-fixes",
-              "astro/changelogs-2"
+              "prima/changelogs"
             ]
           },
           {
             "group": "Wisteria",
-            "pages": []
+            "pages": [
+              "wisteria/introduction",
+              "wisteria/tebex-settings",
+              "wisteria/questions-and-fixes",
+              "wisteria/changelogs"
+            ]
           },
           {
             "group": "Mossgate",
