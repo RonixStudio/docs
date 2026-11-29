@@ -140,7 +140,12 @@
           },
           {
             "group": "Tessera",
-            "pages": []
+            "pages": [
+              "tessera/introduction",
+              "tessera/tebex-settings",
+              "tessera/questions-and-fixes",
+              "tessera/changelogs"
+            ]
           }
         ]
       }
