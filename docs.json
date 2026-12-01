@@ -146,6 +146,15 @@
               "tessera/questions-and-fixes",
               "tessera/changelogs"
             ]
+          },
+          {
+            "group": "Vio",
+            "pages": [
+              "vio/introduction",
+              "vio/tebex-settings",
+              "vio/questions-and-fixes",
+              "vio/changelogs"
+            ]
           }
         ]
       }
