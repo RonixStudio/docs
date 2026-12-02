@@ -1,5 +1,5 @@
 ---
-title: "Changelogs (copy)"
+title: "Changelogs"
 description: "What changed in each version."
 icon:
   name: "file-search-corner"
@@ -8,25 +8,67 @@ icon:
 ---
 
 <Update label="10/13/2026" tags={["RELEASE"]} description="">
-  ### **1.0.0 -** First release.
+  To update, replace every page, asset and the schema (see "Updating from an earlier version" in **README.md**). Your settings are kept.
 
-  - Top bar with Store (with an optional picture, **Navbar Home Image**), your links and CMS pages (with optional icons, **Page Icons**), the package search, the account, the Wishlist and View Cart; the links fold into a menu on phones.
-  - Logo and server address bar: the address in pixel type with the domain's name in the accent colour, a copy window and the player count.
-  - The hub on the home page: every category as a colour tile (**Home Page Categories**), a Join Discord tile (with the member count and its own text, **Discord Tile Text**), a How to Join tile and your own link tiles (**Hub Links**), in rows that fill themselves; **Tile Image** sets the picture inside the tiles.
-  - Category bar with every top-level category on the other pages; child categories as tabs or as tiles on their parent's page.
-  - Category pages: a bar with Go back, the name (first word in the accent colour) and Category Info; package cards with image, name, excerpt (**Package Excerpts**), price bar and View / Buy buttons.
-  - Category showcase under the packages: colour highlight tiles and perk cards per category, written in the settings (**Highlights**, **Perks**).
-  - Modules in a row of panels under every page or in a column on the left or the right (**Module Position**), the featured package slider first; the purchase goal next to the home page text.
-  - Packages in a grid or a list, quantity groups (`1x / 5x / 10x`), gifts, countdowns, discount badges and `/mo` on subscriptions.
-  - Rank comparison table (paid add-on) with section heading rows, striped perks, a highlighted rank and the in-browser editor.
-  - Sale banner with countdown, announcement bar, vote page, Patrons page and FAQ page.
-  - Cart drawer with currency and quantity selectors, gift details and checkout through Tebex Checkout.
-  - Java / Bedrock login, with your server's Floodgate prefix in front of Bedrock players' names (**Bedrock Prefix**).
-  - Colour settings (accent, price bar, panels, background), background image, SEO and Open Graph settings; **Color Preset** with ready-made accents.
-  - Package search, purchase notifications, wishlist, image zoom, sticky buy bar on phones, reviews and your team on the home page (**Team**: one person at a time with their skin).
+  ### **Added**
+
+  - The cart opens as a drawer from the right (full screen on phones) and shows an empty-cart message.
+  - Category tiles on the home page (**Home Page Categories**), and child categories as tiles on their parent's page instead of the menu dropdown (**Subcategories: Category page**).
+  - A Go back button on category pages, to the parent category or the home page.
+  - A gift button on package cards and on featured package slides; slides also get add-to-cart and remove buttons.
+  - Package cards show why a package cannot be bought, and subscriptions show `/mo` after the price.
+  - Packages named like `1 Key`, `5 Keys`, `10 Keys` can share one card with a quantity switch (**Group Packages by Quantity**, off by default).
+  - Up and down arrows on the featured package slider.
+  - A Patrons page: a CMS page with the slug `patrons`, with up to three tiers set under **Patrons**.
+  - A server address window with joining instructions, a Go top button, a payment logos switch and a **Currencies** setting.
+  - Rank table: an optional title and description beside the table, a highlighted package and its badge text, and section heading rows across the table (**Section heading** in the editor).
+  - Your own links in the sidebar menu, after the categories (**Navbar Links**, one per line as `Label | URL`). Links and CMS pages can have an icon, as the categories do (**Page Icons**, or an image URL as a link's third part).
+  - German and Spanish translations for every new text; cart summaries ("3 items") are translated too.
+  - Package search: a search box in the sidebar finds any package by name, with its image and price (**Package Search**, on by default).
+  - FAQ page: on a CMS page with the slug `faq`, every heading becomes a question that opens to its answer.
+  - Purchase notifications: the latest purchases from the Recent Payments module, one at a time in a corner (**Purchase Notifications**, off by default).
+  - **Color Preset**: ready-made main colours; a colour set by hand still wins.
+  - Turkish, French, Portuguese (Brazil) and Polish translations; the login messages ("Username cannot be empty." …) are translatable.
+  - Preview links: a `?ronix_preview=…` link from us opens the theme on a store for a few days without a license, also in Tebex's template preview while another Ronix theme is the active template; trying a theme does not lock the active one.
+  - Wishlist: a heart on package cards and in the package window saves packages to a list kept in the visitor's browser; the Wishlist window shows them with an add-to-basket button (**Wishlist**, on by default).
+  - Image zoom: images in a package's description open full screen when clicked (**Image Zoom**, on by default).
+  - Sticky buy bar: on phones a package's price and add-to-basket button stay in view (**Sticky Buy Bar**, on by default).
+  - Reviews on the home page, written in the settings: name, stars and text (**Reviews**, off by default).
+  - Your team on the home page, under the reviews: one person at a time with their skin, their role and a line about them, and their heads to switch (**Team**, off by default).
+  - **Bedrock Prefix**: Bedrock players log in with your server's Floodgate prefix in front of their name (`.` unless Floodgate was changed; earlier versions always used `*`), spaces in their gamertag become underscores, and shown names leave the prefix out.
+
+  ### **Changed**
+
+  - The license is checked against the new license server. When the license server is busy or cannot be reached, the store still opens, without the paid add-ons, and checks again on the next visit.
+  - Checkout starts the way Tebex requires (a POST to `/checkout/pay`). The cart tells customers that coupons, gift cards and creator codes are entered at checkout.
+  - Logging in, changing a quantity in the cart, package options and the gift card balance send what Tebex's own forms send. Cloudflare in front of Tebex stores has started blocking the requests earlier versions sent, with "Sorry, you have been blocked", so on such a store nobody could log in. If logging in fails another way, a message now says so.
+  - Players' heads: Recent Payments shows each player's head (Tebex gives templates no picture for a payment, so it comes from the player's name), every face now comes from [minotar.net](http://minotar.net), and the account card's body from [mc-api.io](http://mc-api.io) (then NMSR, [minotar.net](http://minotar.net) and [mc-heads.net](http://mc-heads.net) when one cannot), which draw each player's own skin; [mc-heads.net](http://mc-heads.net) showed Steve for some players.
+  - `main.min.js` is about 420 KB instead of 1.6 MB.
+  - A store that never saved the settings gets every setting's default, so a fresh install looks complete.
+  - Payment logos are part of the theme instead of being loaded from imgur; the copyright year updates itself.
+  - Setting descriptions say what each setting does.
+  - The license answer keeps working for a week while the license server cannot be reached, and is tied to the store's address and the theme.
+  - Pages can be zoomed on phones again.
+  - Smaller downloads: lighter JavaScript obfuscation, images in the stylesheet as WebP, compressed background images.
+  - The browser console is no longer muted by the theme.
+  - Rank table perks and values may contain quotes and apostrophes ("Player's Homes") without breaking the table.
   - A CMS page whose text opens with a heading 1 takes that heading as its title, instead of showing its name above it.
-  - Seven languages: English, German, Spanish, Turkish, French, Portuguese (Brazil) and Polish; every text the theme adds is translatable.
-  - Preview links: a `?ronix_preview=…` link from us opens the theme on a store for a few days without a license.
+  - The package window's tabs (Description, Commands …) sit inside the window, on the close button's row, without the box that was drawn behind them.
+  - The Ronix Studios credit in the footer and the license screen show the new Ronix Studios logo.
+
+  ### **Fixed**
+
+  - Between 1024 and 1279 pixels wide, the page kept to 1024 pixels and squeezed the sidebar and its buttons; it now fills the window.
+  - The package window's scrollbar ran up to its close button.
+  - The goal module showed "%62" instead of "62%".
+  - Bedrock players did not get the Bedrock prefix when logging in.
+  - Player names in Recent Payments could inject HTML.
+  - The background colour setting read the wrong value, and the card colour was calculated wrongly.
+  - Vote links broke with Windows line endings; blank lines in vote rewards and links left gaps.
+  - The Discord button's link, and category groups in the mobile menu.
+  - Server and Discord buttons said "0 online" when the count could not be fetched; they now show their hover text.
+  - The home page showed demo text instead of the store's description.
+  - Open Graph tags and missing translations.
 </Update>
 
 ### <Icon icon="store" size="23" />  Store Links
