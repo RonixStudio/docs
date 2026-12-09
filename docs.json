@@ -16,7 +16,7 @@
       "anchors": [
         {
           "anchor": "Website",
-          "href": "https://ronix.studio",
+          "href": "https://ronixstudio.com",
           "icon": "globe",
           "color": {
             "light": "#FFFFFF",
@@ -25,7 +25,7 @@
         },
         {
           "anchor": "Join Community",
-          "href": "https://ronix.studio/discord/",
+          "href": "https://ronixstudio.com/discord/",
           "icon": "discord",
           "color": {
             "light": "#FFFFFF",
@@ -43,7 +43,7 @@
         },
         {
           "anchor": "Voxel/Polymart",
-          "href": "https://polymart.org/user/ronixstudios.22749",
+          "href": "https://voxel.shop/user/22749/ronixstudios",
           "icon": "store",
           "color": {
             "light": "#FFFFFF",
@@ -174,12 +174,7 @@
     "primary": {
       "type": "button",
       "label": "Join Discord",
-      "href": "https://ronix.studio/discord/"
-    }
-  },
-  "footer": {
-    "socials": {
-      "github": "https://github.com/ronixstudios"
+      "href": "https://ronixstudio.com/discord/"
     }
   },
   "icons": {
